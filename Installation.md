@@ -1,0 +1,1 @@
+Install the plugin by simply droping the compiled version of this plugin into your plugins folder.
